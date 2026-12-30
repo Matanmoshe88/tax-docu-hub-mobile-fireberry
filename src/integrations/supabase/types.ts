@@ -48,6 +48,7 @@ export type Database = {
           timezone: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           browser_name?: string | null
           client_id?: string | null
@@ -145,6 +146,7 @@ export type Database = {
           utm_source: string | null
           utm_term: string | null
         }
+        ComputedFields: never
         Insert: {
           ad_id?: string | null
           ad_name?: string | null
@@ -212,6 +214,7 @@ export type Database = {
           phone: string
           verified: boolean | null
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string | null
@@ -241,6 +244,7 @@ export type Database = {
           record_id: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           client_id?: string | null
           created_at?: string
@@ -271,7 +275,7 @@ export type Database = {
           document_type: string
           error: string | null
           id: string
-          pages: Json
+          pages: NonNullable<Json>
           record_id: string
           signature_path: string | null
           signed_pdf_url: string | null
@@ -279,6 +283,7 @@ export type Database = {
           unsigned_pdf_path: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           audit_data?: Json | null
@@ -286,7 +291,7 @@ export type Database = {
           document_type?: string
           error?: string | null
           id?: string
-          pages: Json
+          pages: NonNullable<Json>
           record_id: string
           signature_path?: string | null
           signed_pdf_url?: string | null
@@ -301,7 +306,7 @@ export type Database = {
           document_type?: string
           error?: string | null
           id?: string
-          pages?: Json
+          pages?: NonNullable<Json>
           record_id?: string
           signature_path?: string | null
           signed_pdf_url?: string | null
@@ -315,19 +320,20 @@ export type Database = {
         Row: {
           id: string
           setting_key: string
-          setting_value: Json
+          setting_value: NonNullable<Json>
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           setting_key: string
-          setting_value: Json
+          setting_value: NonNullable<Json>
           updated_at?: string | null
         }
         Update: {
           id?: string
           setting_key?: string
-          setting_value?: Json
+          setting_value?: NonNullable<Json>
           updated_at?: string | null
         }
         Relationships: []
